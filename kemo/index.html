@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Panduan kemoterapi saya</title>
+<meta name="claude:search" content="Chemotherapy patient guide in Malay, English, Chinese and Tamil. A patient picks their treatment and sees their medicines, side effects, self-care steps and when to go to hospital, with read-aloud buttons. Includes a counselling checklist for pharmacists. Large text on white with lavender bands; also a chemo diary or counselling leaflet.">
+<meta name="author" content="Zarif Zainol, RPh 25633">
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#150e24);--ink:light-dark(#21133b,#f1ebfb);--mut:light-dark(#574a70,#bdb0d4);--lav:light-dark(#d3c3f3,#3a2a5c);--pale:light-dark(#f4effd,#21173a);--line:light-dark(#cdbfe6,#46366a);--deep:light-dark(#4a2a86,#cdb8f7);--on:light-dark(#fff,#1b1030);--red:light-dark(#b3142a,#8e1022)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:76px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.55 "Atkinson Hyperlegible","Noto Sans Tamil","Noto Sans SC","PingFang SC",system-ui,sans-serif;overflow-x:clip;overflow-wrap:anywhere}
+.w{max-width:760px;margin:0 auto;padding-inline:max(18px,4vw)}
+h1,h2,h3,p,ul{margin:0}h1{font-size:clamp(32px,8.5vw,48px);line-height:1.08}h2{font-size:clamp(25px,6vw,32px);line-height:1.18}h3{font-size:20px;line-height:1.3}
+:lang(ta) h1,h1:lang(ta){font-size:clamp(27px,7vw,40px);line-height:1.25}:lang(ta) h2{font-size:24px;line-height:1.35}
+button,a.b{font:inherit;color:inherit;cursor:pointer}button:focus-visible,a:focus-visible,summary:focus-visible,input:focus-visible{outline:3px solid var(--deep);outline-offset:2px}
+.mut{color:var(--mut)}.sm{font-size:16px}[hidden]{display:none!important}
+.top{background:var(--lav)}.langs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;padding-block:12px}
+.langs button{min-height:48px;padding:4px;border:2px solid transparent;border-radius:10px;background:var(--bg);font-size:15px;font-weight:700;line-height:1.15}
+.langs button[aria-pressed=true]{background:var(--deep);color:var(--on)}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) clamp(84px,24vw,150px);gap:14px;align-items:end}.hero>div{padding-block:16px 26px}.hero p{margin-top:10px}.hero svg{display:block;width:100%;height:auto}
+.draft{background:#ffe27a;color:#2b2200;padding-block:10px;font-size:16px}
+.fev{background:var(--red);color:#fff;padding-block:14px;font-weight:700}
+.sec{padding-block:30px}.sec.pale{background:var(--pale)}.hd{display:flex;gap:12px;justify-content:space-between;align-items:flex-start;flex-wrap:wrap;margin-bottom:14px}.hd h2{flex:1 1 220px}
+.say{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:6px 16px;border-radius:99px;border:2px solid var(--deep);background:var(--bg);color:var(--deep);font-size:16px;font-weight:700}
+.say svg{width:20px;height:20px;flex:none}.say.on{background:var(--deep);color:var(--on)}
+.rg{display:grid;gap:8px;margin:10px 0 26px}.rg a{display:block;padding:12px 16px;border:2px solid var(--line);border-radius:12px;background:var(--bg);color:var(--ink);text-decoration:none}.rg a:hover{border-color:var(--deep)}.rg b{display:block;font-size:19px}.rg span{display:block;font-size:16px;color:var(--mut)}
+details{border-bottom:1px solid var(--line)}details:first-of-type{border-top:1px solid var(--line)}summary{display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:58px;padding:10px 0;font-weight:700;font-size:19px;cursor:pointer;list-style:none}summary::-webkit-details-marker{display:none}
+summary::after{content:"";width:11px;height:11px;border:solid var(--deep);border-width:0 3px 3px 0;transform:rotate(45deg);flex:none;margin-right:6px}details[open]>summary::after{transform:rotate(225deg)}
+.in{padding-bottom:18px;display:grid;gap:12px}ul{padding-left:22px;display:grid;gap:7px}.urg{background:var(--red);color:#fff;border-radius:12px;padding:12px 16px}.urg h3{font-size:17px;margin-bottom:5px}
+.pk{display:flex;align-items:center;gap:12px;min-height:48px}.pk input,.ck input{width:24px;height:24px;flex:none;accent-color:var(--deep)}
+.go{min-height:52px;padding:8px 22px;border:0;border-radius:12px;background:var(--deep);color:var(--on);font-weight:700}
+.go:disabled{opacity:.45}
+nav{position:sticky;top:0;z-index:5;background:var(--deep);color:var(--on)}nav div{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));max-width:760px;margin:0 auto}nav button{min-height:58px;padding:5px 4px;border:0;background:none;font-size:15px;font-weight:700;line-height:1.15}nav button+button{border-left:1px solid color-mix(in srgb,var(--on) 30%,transparent)}
+.dr{padding-block:16px;border-top:2px solid var(--line)}.dr h3{display:flex;flex-wrap:wrap;gap:4px 12px;align-items:baseline;margin-bottom:8px}.dr small{font-size:15px;font-weight:400;color:var(--mut)}
+.lk{background:none;border:0;padding:8px 0;min-height:44px;color:var(--deep);font-weight:700;text-decoration:underline}
+.st{display:grid;gap:14px;padding:0;list-style:none}.st li{padding-bottom:14px;border-bottom:1px solid var(--line)}.st li:last-child{border:0;padding-bottom:0}
+.er{background:var(--red);color:#fff}.er ul{margin:14px 0}.er .say{background:#fff;color:#8e1022;border-color:#fff}.tel{display:block;margin:6px 0;font-size:28px;font-weight:700;color:var(--deep)}
+.card{background:#fff;color:#1b1030;border:3px solid #b3142a;border-radius:12px;padding:16px 18px;margin-top:12px}.card p+p{margin-top:8px}
+.ck{display:flex;gap:12px;align-items:flex-start;padding:9px 0}.ck input{margin-top:2px}.ph{padding-block:16px;border-top:2px solid var(--line)}
+.qr{max-width:240px;background:#fff;padding:12px;border-radius:12px}.qr svg{display:block;width:100%;height:auto}
+footer{background:var(--lav);padding-block:24px;font-size:16px}footer p+p{margin-top:10px}
+.toast{position:fixed;left:16px;right:16px;bottom:18px;margin:auto;max-width:420px;background:var(--ink);color:var(--bg);padding:12px 16px;border-radius:12px;text-align:center;z-index:9}
+@media(max-width:430px){.langs button:first-child{font-size:14px}nav button{font-size:14px}nav:lang(ta) button{font-size:13px}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header class="top"><div class="w"><div class="langs" id="langs" role="group" aria-label="Bahasa / Language / 语言 / மொழி"></div></div></header>
+<div id="app"></div>
+<div class="toast" id="toast" role="status" hidden></div>
+<script>
+{
+/* Setiap teks: [BM, English, 中文, தமிழ்] */
+const LANGS=[["ms","Bahasa Melayu"],["en","English"],["zh","中文"],["ta","தமிழ்"]];
+const U={
+title:["Panduan kemoterapi saya","My chemotherapy guide","我的化疗指南","எனது கீமோதெரபி வழிகாட்டி"],
+sub:["Ubat anda, kesan sampingan dan cara menjaga diri di rumah.","Your medicines, their side effects and how to look after yourself at home.","您的药物、副作用，以及在家如何照顾自己。","உங்கள் மருந்துகள், பக்க விளைவுகள், வீட்டில் உங்களைக் கவனித்துக்கொள்ளும் முறை."],
+draft:["","","草稿：此中文翻译尚未经专业人员审核。如有疑问，请询问药剂师。(Draft translation, not yet checked)","வரைவு: இந்தத் தமிழ் மொழிபெயர்ப்பு இன்னும் சரிபார்க்கப்படவில்லை. சந்தேகம் இருந்தால் மருந்தாளரிடம் கேளுங்கள். (Draft translation, not yet checked)"],
+fever:["Demam 38°C atau lebih? Terus ke Jabatan Kecemasan hospital terdekat, siang atau malam.","Fever of 38°C or higher? Go straight to the nearest hospital Emergency Department, day or night.","发烧38°C或以上？不论白天或晚上，请立即前往最近医院的急诊部。","38°C அல்லது அதற்கு மேல் காய்ச்சலா? பகலோ இரவோ, உடனே அருகிலுள்ள மருத்துவமனையின் அவசர சிகிச்சைப் பிரிவுக்குச் செல்லுங்கள்."],
+pick:["Pilih rawatan anda","Choose your treatment","选择您的治疗","உங்கள் சிகிச்சையைத் தேர்ந்தெடுக்கவும்"],
+pickh:["Tidak pasti? Tanya pegawai farmasi anda.","Not sure? Ask your pharmacist.","不确定？请询问您的药剂师。","உறுதியாகத் தெரியவில்லையா? உங்கள் மருந்தாளரிடம் கேளுங்கள்."],
+g1:["Kanser payudara","Breast cancer","乳腺癌","மார்பகப் புற்றுநோய்"],
+g2:["Usus, paru-paru dan kanser lain","Bowel, lung and other cancers","肠癌、肺癌及其他癌症","குடல், நுரையீரல் மற்றும் பிற புற்றுநோய்கள்"],
+g3:["Ubat makan sahaja","Tablets or capsules only","仅口服药","வாய்வழி மருந்துகள் மட்டும்"],
+own:["Tiada dalam senarai? Pilih ubat satu-satu","Not in the list? Choose your medicines one by one","不在列表中？逐一选择您的药物","பட்டியலில் இல்லையா? உங்கள் மருந்துகளை ஒவ்வொன்றாகத் தேர்ந்தெடுக்கவும்"],
+show:["Tunjukkan panduan","Show the guide","显示指南","வழிகாட்டியைக் காட்டு"],
+back:["Tukar rawatan","Change treatment","更换治疗","சிகிச்சையை மாற்று"],
+nMed:["Ubat saya","My medicines","我的药物","என் மருந்துகள்"],
+nSE:["Kesan sampingan","Side effects","副作用","பக்க விளைவுகள்"],
+nCare:["Jaga diri","Self-care","自我照顾","சுய பராமரிப்பு"],
+nHelp:["Bila ke hospital","When to go to hospital","何时去医院","எப்போது மருத்துவமனை செல்வது"],
+read:["Baca kuat","Read aloud","朗读","உரக்கப் படி"],
+stop:["Berhenti","Stop","停止","நிறுத்து"],
+novoice:["Telefon ini tiada suara untuk bahasa ini.","This phone has no voice for this language.","此手机没有该语言的语音。","இந்த மொழிக்கான குரல் இந்தத் தொலைபேசியில் இல்லை."],
+what:["Apa itu kemoterapi?","What is chemotherapy?","什么是化疗？","கீமோதெரபி என்றால் என்ன?"],
+whatT:["Kemoterapi ialah ubat untuk memusnahkan sel kanser. Ubat ini juga boleh mengganggu sel badan yang normal, sebab itu ada kesan sampingan. Kebanyakannya sementara dan pulih selepas rawatan tamat.","Chemotherapy is medicine that destroys cancer cells. It can also affect normal cells, which is why side effects happen. Most are temporary and get better after treatment ends.","化疗是用来消灭癌细胞的药物。它也会影响正常细胞，因此会有副作用。大多数副作用是暂时的，治疗结束后会好转。","கீமோதெரபி என்பது புற்றுநோய் செல்களை அழிக்கும் மருந்து. இது சாதாரண செல்களையும் பாதிக்கலாம்; அதனால்தான் பக்க விளைவுகள் ஏற்படுகின்றன. பெரும்பாலானவை தற்காலிகமானவை; சிகிச்சை முடிந்த பின் குணமாகும்."],
+whatN:["Ubat ini bertindak pada sasaran atau hormon tertentu yang membantu kanser membesar. Kesan sampingannya berbeza daripada kemoterapi biasa.","This medicine acts on a specific target or hormone that helps the cancer grow. Its side effects differ from those of usual chemotherapy.","这种药物作用于帮助癌症生长的特定靶点或激素。其副作用与一般化疗不同。","இந்த மருந்து புற்றுநோய் வளர உதவும் குறிப்பிட்ட இலக்கு அல்லது ஹார்மோன் மீது செயல்படுகிறது. இதன் பக்க விளைவுகள் வழக்கமான கீமோதெரபியிலிருந்து வேறுபட்டவை."],
+cyc:["Rawatan diberi mengikut kitaran: hari ubat, kemudian hari rehat supaya badan pulih. Satu kitaran biasanya {n} hari. Ikut tarikh yang diberi oleh doktor anda.","Treatment is given in cycles: medicine days, then rest days so your body can recover. One cycle is usually {n} days. Follow the dates your doctor gives you.","治疗按周期进行：先用药，然后休息，让身体恢复。一个周期通常为{n}天。请按照医生给您的日期。","சிகிச்சை சுழற்சிகளாக வழங்கப்படும்: மருந்து நாட்கள், பின் உடல் மீள ஓய்வு நாட்கள். ஒரு சுழற்சி பொதுவாக {n} நாட்கள். உங்கள் மருத்துவர் கூறும் தேதிகளைப் பின்பற்றுங்கள்."],
+cyc0:["Rawatan diberi mengikut kitaran: hari ubat, kemudian hari rehat supaya badan pulih. Ikut tarikh yang diberi oleh doktor anda.","Treatment is given in cycles: medicine days, then rest days so your body can recover. Follow the dates your doctor gives you.","治疗按周期进行：先用药，然后休息，让身体恢复。请按照医生给您的日期。","சிகிச்சை சுழற்சிகளாக வழங்கப்படும்: மருந்து நாட்கள், பின் உடல் மீள ஓய்வு நாட்கள். உங்கள் மருத்துவர் கூறும் தேதிகளைப் பின்பற்றுங்கள்."],
+cycD:["Ubat ini diambil setiap hari tanpa hari rehat, melainkan doktor kata lain.","This medicine is taken every day with no rest days, unless your doctor says otherwise.","除非医生另有指示，此药每天服用，没有休息日。","மருத்துவர் வேறு கூறாவிட்டால், இந்த மருந்தை ஓய்வு நாட்கள் இன்றி தினமும் எடுக்க வேண்டும்."],
+blood:["Anda perlu ujian darah sebelum rawatan untuk memastikan badan sudah bersedia.","You will need blood tests before treatment to check that your body is ready.","治疗前需要验血，以确认身体已准备好。","உடல் தயாராக உள்ளதா என அறிய, சிகிச்சைக்கு முன் இரத்தப் பரிசோதனை தேவை."],
+drip:["Melalui drip","Through a drip","静脉滴注","டிரிப் மூலம்"],
+oral:["Ubat makan","By mouth","口服","வாய்வழி"],
+oralH:["Cara ambil ubat makan dengan selamat","Taking your tablets or capsules safely","安全服用口服药","வாய்வழி மருந்துகளைப் பாதுகாப்பாக எடுப்பது"],
+seH:["Kesan sampingan yang mungkin berlaku","Side effects you may have","可能出现的副作用","ஏற்படக்கூடிய பக்க விளைவுகள்"],
+seP:["Tidak semua orang mengalaminya. Tekan untuk lihat apa yang perlu dibuat.","Not everyone gets these. Tap one to see what to do.","并非每个人都会出现。点击查看应对方法。","எல்லோருக்கும் இவை ஏற்படாது. என்ன செய்வது என்பதைப் பார்க்க அழுத்தவும்."],
+doH:["Apa yang boleh dibuat","What you can do","您可以这样做","நீங்கள் என்ன செய்யலாம்"],
+goH:["Dapatkan bantuan segera jika","Get help urgently if","如有以下情况，请立即求助","இவை இருந்தால் உடனே உதவி பெறுங்கள்"],
+careH:["Jaga diri di rumah","Looking after yourself at home","在家照顾自己","வீட்டில் உங்களைக் கவனித்தல்"],
+durH:["Sepanjang rawatan","Throughout your treatment","治疗期间","சிகிச்சை முழுவதும்"],
+now:["Pergi ke Jabatan Kecemasan sekarang jika","Go to the Emergency Department now if","如有以下情况，请立即去急诊部","இவை இருந்தால் இப்போதே அவசர சிகிச்சைப் பிரிவுக்குச் செல்லுங்கள்"],
+c999:["Susah bernafas, sakit dada, muka atau bibir bengkak, atau pengsan: telefon 999.","Trouble breathing, chest pain, swollen face or lips, or fainting: call 999.","呼吸困难、胸痛、脸或嘴唇肿胀、昏倒：请拨打999。","மூச்சுத் திணறல், நெஞ்சு வலி, முகம் அல்லது உதடு வீக்கம், மயக்கம்: 999 ஐ அழையுங்கள்."],
+call:["Hal lain atau kurang pasti, waktu pejabat","Anything else, or not sure, office hours","其他问题或不确定，办公时间内","வேறு எதற்கும் அல்லது சந்தேகம் இருந்தால், அலுவலக நேரத்தில்"],
+callN:["Unit Rawatan Harian, Hospital Kepala Batas, sambungan 303. Selepas waktu pejabat, pergi ke Kecemasan hospital terdekat jika ada tanda di atas.","Day Care Unit, Hospital Kepala Batas, extension 303. After office hours, go to the nearest hospital Emergency Department if you have any sign above.","甲抛峇底医院日间护理部，分机303。非办公时间如有以上任何症状，请前往最近医院的急诊部。","பகல்நேர சிகிச்சைப் பிரிவு, கெப்பாலா பத்தாஸ் மருத்துவமனை, நீட்டிப்பு 303. அலுவலக நேரத்திற்குப் பின், மேலே உள்ள அறிகுறிகள் இருந்தால் அருகிலுள்ள மருத்துவமனையின் அவசரப் பிரிவுக்குச் செல்லுங்கள்."],
+card:["Tunjukkan ini kepada staf kecemasan","Show this to the emergency staff","请向急诊人员出示","இதை அவசரப் பிரிவு ஊழியரிடம் காட்டுங்கள்"],
+note:["Panduan ini umum. Jika doktor atau pegawai farmasi memberi arahan lain, ikut arahan mereka.","This is general guidance. If your doctor or pharmacist tells you something different, follow their advice.","本指南为一般资料。如医生或药剂师另有指示，请听从他们。","இது பொதுவான வழிகாட்டி. உங்கள் மருத்துவர் அல்லது மருந்தாளர் வேறு கூறினால், அதையே பின்பற்றுங்கள்."],
+priv:["Laman ini tidak meminta atau menyimpan nama, IC atau maklumat kesihatan anda.","This page does not ask for or keep your name, IC or health details.","本页面不会索取或保存您的姓名、身份证号码或健康资料。","இந்தப் பக்கம் உங்கள் பெயர், IC அல்லது உடல்நல விவரங்களைக் கேட்காது, சேமிக்காது."]
+};
+const NOW=[
+["Demam 38°C atau lebih, atau menggigil","Fever of 38°C or higher, or shivering","发烧38°C或以上，或发冷发抖","38°C அல்லது அதற்கு மேல் காய்ச்சல், அல்லது நடுக்கம்"],
+["Pendarahan yang tidak berhenti, muntah darah, atau najis hitam atau berdarah","Bleeding that does not stop, vomiting blood, or black or bloody stools","流血不止、呕血，或黑便、血便","நிற்காத இரத்தப்போக்கு, இரத்த வாந்தி, கருப்பு அல்லது இரத்தம் கலந்த மலம்"],
+["Muntah berterusan sehingga tidak boleh minum","Vomiting so much that you cannot keep fluids down","持续呕吐，无法喝水","எதையும் குடிக்க முடியாத அளவு தொடர் வாந்தி"],
+["Cirit-birit teruk: 4 kali atau lebih daripada biasa dalam sehari, atau rasa sangat lemah","Severe diarrhoea: 4 or more times a day above your normal, or feeling very weak","严重腹泻：每天比平时多4次或以上，或非常虚弱","கடுமையான வயிற்றுப்போக்கு: வழக்கத்தைவிட நாளுக்கு 4 முறை அல்லது அதற்கு மேல், அல்லது மிகுந்த பலவீனம்"],
+["Susah bernafas, sakit dada atau pengsan","Trouble breathing, chest pain or fainting","呼吸困难、胸痛或昏倒","மூச்சுத் திணறல், நெஞ்சு வலி அல்லது மயக்கம்"]];
+const FEVX=["Jangan makan ubat demam sebelum periksa suhu, kerana ia boleh menyembunyikan demam. Beritahu staf: \"Saya sedang menjalani kemoterapi.\"","Do not take fever medicine before checking your temperature, as it can hide a fever. Tell the staff: \"I am having chemotherapy.\"","量体温前不要服用退烧药，因为它会掩盖发烧。请告诉医护人员：“我正在接受化疗。”","வெப்பநிலையைப் பார்க்கும் முன் காய்ச்சல் மருந்து எடுக்காதீர்கள்; அது காய்ச்சலை மறைக்கலாம். ஊழியரிடம் சொல்லுங்கள்: \"நான் கீமோதெரபி பெறுகிறேன்.\""];
+/* n nama, w bila, d buat apa, r segera */
+const SE={
+inf:{n:["Risiko jangkitan kuman","Risk of infection","感染风险","தொற்று அபாயம்"],w:["Paling berisiko 7 hingga 14 hari selepas rawatan, apabila sel darah putih rendah","Highest risk 7 to 14 days after treatment, when white blood cells are low","治疗后7至14天白血球偏低时风险最高","சிகிச்சைக்குப் பின் 7 முதல் 14 நாட்களில், வெள்ளை இரத்த அணுக்கள் குறையும்போது அபாயம் அதிகம்"],
+d:[["Simpan termometer di rumah dan periksa suhu bila rasa tidak sihat","Keep a thermometer at home and check your temperature when you feel unwell","家中备体温计，感到不适时量体温","வீட்டில் வெப்பமானி வைத்திருங்கள்; உடல்நலம் சரியில்லை என்றால் வெப்பநிலை பாருங்கள்"],["Kerap basuh tangan, elak orang sakit dan tempat sesak, pakai pelitup muka","Wash hands often, avoid sick people and crowds, wear a face mask","勤洗手，避开病人和人多的地方，戴口罩","அடிக்கடி கை கழுவுங்கள்; நோயாளிகள், கூட்டத்தைத் தவிருங்கள்; முகக்கவசம் அணியுங்கள்"]],
+r:[["Demam 38°C atau lebih, atau menggigil","Fever of 38°C or higher, or shivering","发烧38°C或以上，或发冷发抖","38°C அல்லது அதற்கு மேல் காய்ச்சல், அல்லது நடுக்கம்"]]},
+ana:{n:["Letih dan kurang darah","Tiredness and low red blood cells","疲倦和贫血","சோர்வு மற்றும் இரத்தசோகை"],w:["Bertambah perlahan-lahan selepas beberapa kitaran","Builds up slowly over several cycles","经过几个周期后逐渐加重","பல சுழற்சிகளில் மெதுவாக அதிகரிக்கும்"],
+d:[["Rehat secukupnya, tetapi terus bergerak ringan setiap hari","Rest enough, but keep doing light activity every day","充分休息，但每天保持轻度活动","போதிய ஓய்வு எடுங்கள்; ஆனால் தினமும் இலேசான செயல்பாடு தொடருங்கள்"],["Bangun perlahan-lahan supaya tidak pening","Get up slowly so you do not feel dizzy","慢慢起身，避免头晕","தலைச்சுற்றல் வராமல் மெதுவாக எழுங்கள்"],["Jangan ambil ubat tambah darah sendiri tanpa bertanya","Do not take iron or blood tonics without asking first","未经询问，不要自行服用补血药","கேட்காமல் இரும்புச்சத்து அல்லது இரத்த மருந்துகளை நீங்களாக எடுக்காதீர்கள்"]],
+r:[["Sesak nafas, sakit dada, jantung berdebar atau pengsan","Breathlessness, chest pain, pounding heart or fainting","气促、胸痛、心悸或昏倒","மூச்சுத் திணறல், நெஞ்சு வலி, படபடப்பு அல்லது மயக்கம்"]]},
+ble:{n:["Mudah lebam atau berdarah","Easy bruising or bleeding","容易瘀伤或出血","எளிதில் கன்றிப்போதல் அல்லது இரத்தப்போக்கு"],w:["Biasanya 1 hingga 3 minggu selepas rawatan","Usually 1 to 3 weeks after treatment","通常在治疗后1至3周","பொதுவாக சிகிச்சைக்குப் பின் 1 முதல் 3 வாரங்களில்"],
+d:[["Guna berus gigi lembut dan pencukur elektrik","Use a soft toothbrush and an electric shaver","使用软毛牙刷和电动剃须刀","மென்மையான பல் துலக்கி, மின்சார சவரக் கருவி பயன்படுத்துங்கள்"],["Jangan ambil aspirin atau ubat tahan sakit seperti ibuprofen melainkan doktor benarkan","Do not take aspirin or painkillers like ibuprofen unless your doctor allows it","除非医生允许，不要服用阿司匹林或布洛芬等止痛药","மருத்துவர் அனுமதிக்காமல் ஆஸ்பிரின் அல்லது ஐபுப்ரோஃபென் போன்ற வலிநிவாரணிகளை எடுக்காதீர்கள்"],["Jika luka, tekan selama 10 minit","If you get a cut, press on it for 10 minutes","如有伤口，按压10分钟","வெட்டுக்காயம் ஏற்பட்டால் 10 நிமிடம் அழுத்திப் பிடியுங்கள்"]],
+r:[["Darah tidak berhenti, muntah darah, atau najis hitam","Bleeding that does not stop, vomiting blood, or black stools","流血不止、呕血或黑便","நிற்காத இரத்தப்போக்கு, இரத்த வாந்தி அல்லது கருப்பு மலம்"],["Sakit kepala teruk secara tiba-tiba","Sudden severe headache","突然剧烈头痛","திடீர் கடுமையான தலைவலி"]]},
+hai:{n:["Rambut gugur","Hair loss","脱发","முடி உதிர்தல்"],w:["Biasanya bermula 2 hingga 3 minggu selepas rawatan pertama. Rambut akan tumbuh semula selepas rawatan tamat","Usually starts 2 to 3 weeks after the first treatment. Hair grows back after treatment ends","通常在第一次治疗后2至3周开始。治疗结束后头发会重新长出","பொதுவாக முதல் சிகிச்சைக்குப் பின் 2 முதல் 3 வாரங்களில் தொடங்கும். சிகிச்சை முடிந்த பின் முடி மீண்டும் வளரும்"],
+d:[["Guna syampu dan sikat yang lembut; elak pewarna dan rawatan kimia rambut","Use a gentle shampoo and soft brush; avoid dyes and chemical hair treatments","使用温和洗发水和软梳；避免染发和化学护发","மென்மையான ஷாம்பு, சீப்பு பயன்படுத்துங்கள்; சாயம், இரசாயன முடி சிகிச்சைகளைத் தவிருங்கள்"],["Lindungi kulit kepala daripada matahari dengan tudung, selendang, topi atau rambut palsu","Protect your scalp from the sun with a scarf, hat or wig","用头巾、帽子或假发保护头皮免受日晒","தலைத்துணி, தொப்பி அல்லது விக் கொண்டு தலையை வெயிலிலிருந்து பாதுகாக்கவும்"]],r:[]},
+nau:{n:["Loya dan muntah","Nausea and vomiting","恶心和呕吐","குமட்டல் மற்றும் வாந்தி"],w:["Boleh bermula dalam 24 jam pertama dan berlarutan beberapa hari","Can start in the first 24 hours and last a few days","可能在首24小时内开始，并持续数天","முதல் 24 மணி நேரத்தில் தொடங்கி சில நாட்கள் நீடிக்கலாம்"],
+d:[["Ambil ubat tahan muntah mengikut jadual, jangan tunggu sampai muntah","Take your anti-sickness medicine on schedule; do not wait until you vomit","按时服用止吐药，不要等到呕吐才吃","வாந்தி தடுப்பு மருந்தை நேரப்படி எடுங்கள்; வாந்தி வரும் வரை காத்திருக்காதீர்கள்"],["Makan sedikit tetapi kerap; elak makanan berminyak dan berbau kuat","Eat small meals often; avoid oily or strong-smelling food","少量多餐；避免油腻和气味浓的食物","சிறிது சிறிதாக அடிக்கடி சாப்பிடுங்கள்; எண்ணெய், கடும் வாசனை உணவுகளைத் தவிருங்கள்"],["Minum air sedikit demi sedikit sepanjang hari","Sip fluids through the day","全天小口喝水","நாள் முழுவதும் சிறிது சிறிதாக நீர் பருகுங்கள்"]],
+r:[["Muntah lebih 24 jam, atau tidak boleh minum langsung","Vomiting for more than 24 hours, or unable to drink at all","呕吐超过24小时，或完全无法喝水","24 மணி நேரத்திற்கு மேல் வாந்தி, அல்லது எதுவும் குடிக்க முடியாமை"]]},
+mou:{n:["Ulser mulut","Mouth ulcers","口腔溃疡","வாய்ப்புண்"],w:["Biasanya 5 hingga 10 hari selepas rawatan","Usually 5 to 10 days after treatment","通常在治疗后5至10天","பொதுவாக சிகிச்சைக்குப் பின் 5 முதல் 10 நாட்களில்"],
+d:[["Gosok gigi dengan berus lembut selepas makan dan sebelum tidur","Brush with a soft toothbrush after meals and before bed","饭后和睡前用软毛牙刷刷牙","உணவுக்குப் பின்னும் தூங்கும் முன்னும் மென்மையான துலக்கியால் பல் துலக்குங்கள்"],["Kerap berkumur dengan ubat kumur yang diberi; elak ubat kumur beralkohol","Rinse often with the mouthwash you were given; avoid alcohol mouthwash","常用医院给的漱口水漱口；避免含酒精的漱口水","கொடுக்கப்பட்ட வாய்க்கழுவியால் அடிக்கடி கொப்பளியுங்கள்; ஆல்கஹால் உள்ளவற்றைத் தவிருங்கள்"],["Elak makanan pedas, masam, keras atau terlalu panas","Avoid spicy, sour, hard or very hot food","避免辛辣、酸、硬或过烫的食物","காரம், புளிப்பு, கடினமான அல்லது மிகச் சூடான உணவைத் தவிருங்கள்"]],
+r:[["Tidak boleh makan atau minum kerana sakit","Too painful to eat or drink","疼得无法进食或喝水","வலியால் சாப்பிடவோ குடிக்கவோ முடியாமை"],["Ada tompok putih, pendarahan atau demam","White patches, bleeding or fever","出现白斑、出血或发烧","வெள்ளைத் திட்டுகள், இரத்தப்போக்கு அல்லது காய்ச்சல்"]]},
+ner:{n:["Kebas tangan dan kaki","Numb hands and feet","手脚麻木","கை கால் மரத்துப்போதல்"],w:["Boleh bertambah dengan setiap kitaran","Can get worse with each cycle","可能随每个周期加重","ஒவ்வொரு சுழற்சியிலும் அதிகரிக்கலாம்"],
+d:[["Periksa kaki setiap hari, kerana luka mungkin tidak terasa","Check your feet every day, as you may not feel a cut","每天检查双脚，因为受伤时可能没有感觉","காயம் தெரியாமல் போகலாம்; தினமும் பாதங்களைப் பாருங்கள்"],["Pakai kasut selesa dan berhati-hati dengan air panas","Wear comfortable shoes and take care with hot water","穿舒适的鞋子，小心热水","வசதியான காலணி அணியுங்கள்; சூடான நீரில் கவனமாக இருங்கள்"],["Beritahu kami jika susah mengancing baju, menulis atau berjalan; dos mungkin perlu diubah","Tell us if buttons, writing or walking become difficult; your dose may need changing","如扣纽扣、写字或走路有困难，请告诉我们，可能需要调整剂量","பொத்தான் போடுவது, எழுதுவது, நடப்பது கடினமானால் சொல்லுங்கள்; மருந்தளவை மாற்ற வேண்டியிருக்கலாம்"]],
+r:[["Tidak boleh berjalan, atau kerap jatuh","Unable to walk, or falling often","无法走路或经常跌倒","நடக்க முடியாமை அல்லது அடிக்கடி விழுதல்"]]},
+dia:{n:["Cirit-birit","Diarrhoea","腹泻","வயிற்றுப்போக்கு"],w:["Biasanya 3 hingga 10 hari selepas rawatan","Usually 3 to 10 days after treatment","通常在治疗后3至10天","பொதுவாக சிகிச்சைக்குப் பின் 3 முதல் 10 நாட்களில்"],
+d:[["Minum banyak air dan garam rehidrasi (ORS)","Drink plenty of fluids and oral rehydration salts (ORS)","多喝水和口服补液盐（ORS）","நிறைய நீரும் வாய்வழி நீரேற்ற உப்புக் கரைசலும் (ORS) குடியுங்கள்"],["Makan nasi, bubur, roti dan pisang; elak susu, makanan pedas dan berminyak","Eat rice, porridge, bread and bananas; avoid milk, spicy and oily food","吃米饭、粥、面包和香蕉；避免牛奶、辛辣和油腻食物","சாதம், கஞ்சி, ரொட்டி, வாழைப்பழம் சாப்பிடுங்கள்; பால், காரம், எண்ணெய் உணவைத் தவிருங்கள்"],["Ambil ubat cirit-birit hanya seperti yang diajar. Jangan ambil jika demam atau najis berdarah","Take diarrhoea medicine only as you were taught. Do not take it if you have a fever or bloody stools","只按指导服用止泻药。如发烧或便血，请勿服用","கற்பிக்கப்பட்டபடி மட்டுமே வயிற்றுப்போக்கு மருந்து எடுங்கள். காய்ச்சல் அல்லது இரத்த மலம் இருந்தால் எடுக்காதீர்கள்"]],
+r:[["4 kali atau lebih daripada biasa dalam sehari","4 or more times a day above your normal","每天比平时多4次或以上","வழக்கத்தைவிட நாளுக்கு 4 முறை அல்லது அதற்கு மேல்"],["Demam, najis berdarah, atau rasa sangat lemah dan pening","Fever, bloody stools, or feeling very weak and dizzy","发烧、便血，或非常虚弱头晕","காய்ச்சல், இரத்த மலம், அல்லது மிகுந்த பலவீனமும் தலைச்சுற்றலும்"]]},
+hfs:{n:["Tapak tangan dan kaki merah atau pedih","Red or sore palms and soles","手掌和脚底发红或疼痛","உள்ளங்கை, உள்ளங்கால் சிவத்தல் அல்லது வலி"],w:["Bermula dengan rasa kebas atau kemerahan","Starts with tingling or redness","先出现刺痛或发红","கூச்ச உணர்வு அல்லது சிவப்புடன் தொடங்கும்"],
+d:[["Sapu krim pelembap dengan kerap, terutama selepas mandi","Apply moisturiser often, especially after bathing","常涂润肤霜，尤其是洗澡后","அடிக்கடி, குறிப்பாகக் குளித்த பின், ஈரப்பத கிரீம் தடவுங்கள்"],["Elak air panas, geseran kuat, kasut ketat dan matahari terik","Avoid hot water, hard rubbing, tight shoes and strong sun","避免热水、用力摩擦、紧鞋和烈日","சூடான நீர், கடும் உராய்வு, இறுக்கமான காலணி, கடும் வெயிலைத் தவிருங்கள்"]],
+r:[["Melepuh, kulit pecah, atau terlalu sakit untuk berjalan atau memegang barang","Blisters, broken skin, or too sore to walk or hold things","起水泡、皮肤破裂，或疼得无法走路或拿东西","கொப்புளம், தோல் வெடிப்பு, அல்லது நடக்கவோ பொருட்களைப் பிடிக்கவோ முடியாத வலி"]]},
+ski:{n:["Ruam, gatal atau perubahan kuku","Rash, itching or nail changes","皮疹、瘙痒或指甲变化","தடிப்பு, அரிப்பு அல்லது நக மாற்றங்கள்"],w:["Boleh berlaku pada bila-bila masa","Can happen at any time","随时可能发生","எப்போது வேண்டுமானாலும் ஏற்படலாம்"],
+d:[["Guna sabun lembut dan pelembap; lindungi kulit daripada matahari","Use mild soap and moisturiser; protect your skin from the sun","使用温和肥皂和润肤霜；避免皮肤日晒","மென்மையான சோப்பு, ஈரப்பத கிரீம் பயன்படுத்துங்கள்; வெயிலிலிருந்து தோலைப் பாதுகாக்கவும்"],["Pastikan kuku pendek dan jangan menggaru","Keep nails short and do not scratch","保持指甲短，不要抓挠","நகங்களைக் குட்டையாக வைத்திருங்கள்; சொறியாதீர்கள்"]],
+r:[["Ruam merebak dengan lepuh atau kulit mengelupas, atau ulser di mulut atau mata","Spreading rash with blisters or peeling skin, or sores in the mouth or eyes","皮疹扩散并起水泡或脱皮，或口腔、眼睛溃烂","கொப்புளம் அல்லது தோல் உரிதலுடன் பரவும் தடிப்பு, அல்லது வாய் அல்லது கண்ணில் புண்"]]},
+pai:{n:["Sakit otot dan sendi","Muscle and joint pain","肌肉和关节疼痛","தசை மற்றும் மூட்டு வலி"],w:["Biasanya 2 hingga 5 hari selepas rawatan","Usually 2 to 5 days after treatment","通常在治疗后2至5天","பொதுவாக சிகிச்சைக்குப் பின் 2 முதல் 5 நாட்களில்"],
+d:[["Rehat dan buat regangan ringan","Rest and do gentle stretches","休息并做轻柔伸展","ஓய்வெடுங்கள்; இலேசாக உடலை நீட்டுங்கள்"],["Periksa suhu dahulu sebelum ambil paracetamol","Check your temperature before taking paracetamol","服用扑热息痛前先量体温","பாராசிட்டமால் எடுக்கும் முன் வெப்பநிலையைப் பாருங்கள்"]],
+r:[["Sakit belakang dengan kaki kebas atau lemah","Back pain with numb or weak legs","背痛并伴有双腿麻木或无力","கால் மரத்தல் அல்லது பலவீனத்துடன் முதுகுவலி"]]},
+kid:{n:["Kesan pada buah pinggang","Effects on the kidneys","对肾脏的影响","சிறுநீரகங்களில் விளைவு"],w:["Beberapa hari selepas setiap rawatan","In the days after each treatment","每次治疗后的数天内","ஒவ்வொரு சிகிச்சைக்குப் பின் சில நாட்களில்"],
+d:[["Minum air secukupnya seperti yang dinasihatkan","Drink enough water, as you were advised","按照指示喝足够的水","அறிவுறுத்தியபடி போதிய நீர் குடியுங்கள்"],["Jangan ambil ubat tahan sakit seperti ibuprofen atau ubat tradisional tanpa bertanya","Do not take painkillers like ibuprofen or traditional remedies without asking","未经询问，不要服用布洛芬等止痛药或传统药物","கேட்காமல் ஐபுப்ரோஃபென் போன்ற வலிநிவாரணி அல்லது பாரம்பரிய மருந்து எடுக்காதீர்கள்"]],
+r:[["Kencing sangat sedikit","Passing very little urine","尿量很少","மிகக் குறைவாகச் சிறுநீர் கழித்தல்"],["Kejang otot, sangat lemah atau jantung berdebar","Muscle cramps, severe weakness or pounding heart","肌肉抽筋、非常虚弱或心悸","தசைப்பிடிப்பு, மிகுந்த பலவீனம் அல்லது படபடப்பு"]]},
+hea:{n:["Kesan pada jantung","Effects on the heart","对心脏的影响","இதயத்தில் விளைவு"],w:["Jarang berlaku. Jantung anda mungkin diperiksa dengan ECG atau ECHO","Not common. Your heart may be checked with an ECG or ECHO","不常见。医生可能安排心电图或心脏超声检查","அரிதானது. ECG அல்லது ECHO மூலம் இதயம் பரிசோதிக்கப்படலாம்"],
+d:[["Hadir semua temujanji pemeriksaan jantung","Keep all your heart check appointments","按时赴所有心脏检查的预约","அனைத்து இதயப் பரிசோதனைகளுக்கும் தவறாமல் வாருங்கள்"],["Beritahu doktor jika anda ada sakit jantung atau darah tinggi","Tell your doctor if you have heart disease or high blood pressure","如有心脏病或高血压，请告诉医生","இதய நோய் அல்லது உயர் இரத்த அழுத்தம் இருந்தால் மருத்துவரிடம் சொல்லுங்கள்"]],
+r:[["Sesak nafas, sakit dada, jantung berdebar, pengsan atau kaki bengkak","Breathlessness, chest pain, pounding heart, fainting or swollen legs","气促、胸痛、心悸、昏倒或腿肿","மூச்சுத் திணறல், நெஞ்சு வலி, படபடப்பு, மயக்கம் அல்லது கால் வீக்கம்"]]},
+all:{n:["Alahan semasa drip","Allergic reaction during the drip","滴注时过敏反应","டிரிப்பின்போது ஒவ்வாமை"],w:["Semasa ubat masuk, terutama 15 minit pertama","While the medicine runs in, especially the first 15 minutes","药物滴注时，尤其是首15分钟","மருந்து ஏறும்போது, குறிப்பாக முதல் 15 நிமிடங்களில்"],
+d:[["Terus beritahu jururawat jika gatal, muka panas, menggigil, dada ketat atau sakit belakang","Tell the nurse at once if you feel itchy, flushed, shivery, tight in the chest or have back pain","如感到瘙痒、脸红发热、发抖、胸闷或背痛，立即告诉护士","அரிப்பு, முகம் சிவத்தல், நடுக்கம், நெஞ்சு இறுக்கம் அல்லது முதுகுவலி இருந்தால் உடனே செவிலியரிடம் சொல்லுங்கள்"]],
+r:[["Di rumah: muka atau bibir bengkak, atau susah bernafas. Telefon 999","At home: swollen face or lips, or trouble breathing. Call 999","在家中：脸或嘴唇肿胀，或呼吸困难。拨打999","வீட்டில்: முகம் அல்லது உதடு வீக்கம், அல்லது மூச்சுத் திணறல். 999 ஐ அழையுங்கள்"]]},
+liv:{n:["Kesan pada hati","Effects on the liver","对肝脏的影响","கல்லீரலில் விளைவு"],w:["Dikesan melalui ujian darah","Found through blood tests","通过验血发现","இரத்தப் பரிசோதனை மூலம் கண்டறியப்படும்"],
+d:[["Jangan terlepas ujian darah","Do not miss your blood tests","不要错过验血","இரத்தப் பரிசோதனைகளைத் தவறவிடாதீர்கள்"],["Elak alkohol dan ubat tradisional","Avoid alcohol and traditional remedies","避免酒精和传统药物","மது மற்றும் பாரம்பரிய மருந்துகளைத் தவிருங்கள்"]],
+r:[["Mata atau kulit kuning, air kencing gelap, atau sakit perut sebelah kanan","Yellow eyes or skin, dark urine, or pain on the right side of the tummy","眼睛或皮肤发黄、尿色深，或右腹疼痛","கண் அல்லது தோல் மஞ்சள், கருமையான சிறுநீர், அல்லது வலப்புற வயிற்று வலி"]]},
+bp:{n:["Darah tinggi, kaki bengkak dan kalium rendah","High blood pressure, swollen legs and low potassium","高血压、腿肿和低血钾","உயர் இரத்த அழுத்தம், கால் வீக்கம், குறைந்த பொட்டாசியம்"],w:["Paling perlu dipantau pada bulan-bulan awal","Needs the closest checking in the first months","最初几个月最需要监测","முதல் சில மாதங்களில் கூடுதல் கண்காணிப்பு தேவை"],
+d:[["Periksa tekanan darah seperti yang dinasihatkan","Check your blood pressure as advised","按指示量血压","அறிவுறுத்தியபடி இரத்த அழுத்தத்தைப் பாருங்கள்"],["Ambil steroid (prednisolone) setiap hari seperti diarah","Take your steroid (prednisolone) every day as directed","按指示每天服用类固醇（prednisolone）","அறிவுறுத்தியபடி ஸ்டீராய்டை (prednisolone) தினமும் எடுங்கள்"]],
+r:[["Sesak nafas, jantung berdebar, atau otot sangat lemah","Breathlessness, pounding heart, or severe muscle weakness","气促、心悸或肌肉严重无力","மூச்சுத் திணறல், படபடப்பு, அல்லது கடும் தசை பலவீனம்"]]}
+};
+const HEART=["Beritahu kami jika sesak nafas, kaki bengkak atau jantung berdebar","Tell us if you have breathlessness, swollen legs or a pounding heart","如有气促、腿肿或心悸，请告诉我们","மூச்சுத் திணறல், கால் வீக்கம் அல்லது படபடப்பு இருந்தால் சொல்லுங்கள்"];
+const RED=[["Air kencing merah selama 1 hingga 2 hari adalah normal; itu warna ubat","Red urine for 1 to 2 days is normal; it is the colour of the medicine","1至2天内尿液呈红色属正常，那是药物的颜色","1 முதல் 2 நாட்கள் சிவப்பு நிற சிறுநீர் இயல்பானது; அது மருந்தின் நிறம்"],["Beritahu jururawat serta-merta jika tempat drip sakit, pedih atau bengkak","Tell the nurse at once if the drip site hurts, burns or swells","如滴注部位疼痛、灼热或肿胀，立即告诉护士","டிரிப் போட்ட இடம் வலி, எரிச்சல் அல்லது வீக்கம் இருந்தால் உடனே செவிலியரிடம் சொல்லுங்கள்"]];
+const GRAPE=["Elak limau gedang (grapefruit) dan jusnya","Avoid grapefruit and grapefruit juice","避免西柚（葡萄柚）及其果汁","கிரேப்ஃப்ரூட் பழத்தையும் அதன் சாற்றையும் தவிருங்கள்"];
+const D3W=["Biasanya diambil sekali sehari selama 21 hari, kemudian rehat 7 hari","Usually taken once a day for 21 days, then 7 days of rest","通常每天一次，连服21天，然后休息7天","பொதுவாக 21 நாட்கள் தினமும் ஒரு முறை, பின் 7 நாட்கள் ஓய்வு"];
+/* o:1 ubat makan, nc:1 bukan sitotoksik; s kesan sampingan ikut keutamaan */
+const DR={
+cape:{n:"Capecitabine",o:1,s:["dia","hfs","mou","nau","inf","hea"],t:[
+["Telan dengan air dalam masa 30 minit selepas makan, pagi dan malam (jarak kira-kira 12 jam)","Swallow with water within 30 minutes after food, morning and evening (about 12 hours apart)","饭后30分钟内用水吞服，早晚各一次（相隔约12小时）","உணவுக்குப் பின் 30 நிமிடத்திற்குள் நீருடன் விழுங்குங்கள்; காலையும் மாலையும் (சுமார் 12 மணி நேர இடைவெளி)"],
+["Biasanya 14 hari ambil ubat, kemudian 7 hari rehat. Ikut jadual anda","Usually 14 days of tablets, then 7 days of rest. Follow your own schedule","通常服药14天，然后休息7天。请按照您的时间表","பொதுவாக 14 நாட்கள் மருந்து, பின் 7 நாட்கள் ஓய்வு. உங்கள் அட்டவணையைப் பின்பற்றுங்கள்"],
+["BERHENTI ambil dan hubungi hospital jika cirit-birit 4 kali atau lebih daripada biasa, ulser mulut teruk, muntah teruk, tapak tangan atau kaki sangat sakit, sakit dada atau demam","STOP taking it and contact the hospital if you have 4 or more extra stools a day, bad mouth ulcers, severe vomiting, very sore palms or soles, chest pain or fever","如每天腹泻比平时多4次或以上、严重口腔溃疡、严重呕吐、手脚掌剧痛、胸痛或发烧，请停药并联系医院","வழக்கத்தைவிட 4 முறை அல்லது அதற்கு மேல் வயிற்றுப்போக்கு, கடும் வாய்ப்புண், கடும் வாந்தி, உள்ளங்கை அல்லது உள்ளங்காலில் கடும் வலி, நெஞ்சு வலி, காய்ச்சல் இருந்தால் மருந்தை நிறுத்தி மருத்துவமனையைத் தொடர்புகொள்ளுங்கள்"],
+["Beritahu kami jika anda ambil warfarin, phenytoin atau asid folik","Tell us if you take warfarin, phenytoin or folic acid","如您服用warfarin、phenytoin或叶酸，请告诉我们","warfarin, phenytoin அல்லது ஃபோலிக் அமிலம் எடுத்தால் சொல்லுங்கள்"]]},
+fu:{n:"5-Fluorouracil (5-FU)",s:["mou","dia","inf","nau","hea"],t:[["Sakit dada semasa atau selepas rawatan: beritahu jururawat atau terus ke Kecemasan","Chest pain during or after treatment: tell the nurse or go straight to Emergency","治疗期间或之后胸痛：告诉护士或立即去急诊部","சிகிச்சையின்போது அல்லது பின் நெஞ்சு வலி: செவிலியரிடம் சொல்லுங்கள் அல்லது உடனே அவசரப் பிரிவுக்குச் செல்லுங்கள்"]]},
+oxa:{n:"Oxaliplatin",s:["ner","nau","dia","ble","all"],t:[
+["Elak minuman sejuk, ais, makanan sejuk dan memegang benda sejuk selama 3 hingga 5 hari selepas rawatan","Avoid cold drinks, ice, cold food and touching cold things for 3 to 5 days after treatment","治疗后3至5天内避免冷饮、冰、冷食和接触冰冷物品","சிகிச்சைக்குப் பின் 3 முதல் 5 நாட்கள் குளிர்பானம், ஐஸ், குளிர்ந்த உணவு, குளிர்ந்த பொருட்களைத் தொடுவதைத் தவிருங்கள்"],
+["Pakai sarung tangan bila ambil barang dari peti sejuk","Wear gloves when taking things from the fridge","从冰箱取物时戴手套","குளிர்சாதனப் பெட்டியிலிருந்து பொருள் எடுக்கும்போது கையுறை அணியுங்கள்"],
+["Tekak rasa ketat selepas terkena sejuk boleh berlaku. Jika susah bernafas, telefon 999","Your throat may feel tight after cold. If you have trouble breathing, call 999","接触冷后喉咙可能有紧缩感。如呼吸困难，拨打999","குளிருக்குப் பின் தொண்டை இறுக்கமாக உணரலாம். மூச்சுத் திணறல் இருந்தால் 999 ஐ அழையுங்கள்"]]},
+iri:{n:"Irinotecan",s:["dia","inf","nau","hai"],t:[
+["Berpeluh, air liur berlebihan, kejang perut atau cirit-birit dalam 24 jam pertama: beritahu staf atau ke hospital segera, ada ubat khas untuknya","Sweating, extra saliva, tummy cramps or diarrhoea in the first 24 hours: tell staff or go to hospital quickly, as there is a specific medicine for it","首24小时内出汗、流口水增多、腹部绞痛或腹泻：请告诉医护人员或尽快去医院，有专门药物可治疗","முதல் 24 மணி நேரத்தில் வியர்வை, அதிக உமிழ்நீர், வயிற்றுப் பிடிப்பு அல்லது வயிற்றுப்போக்கு: ஊழியரிடம் சொல்லுங்கள் அல்லது விரைவாக மருத்துவமனை செல்லுங்கள்; இதற்குத் தனி மருந்து உண்டு"],
+["Selepas 24 jam: mula ambil loperamide pada najis cair yang pertama, tepat seperti arahan pegawai farmasi","After 24 hours: start loperamide at the first loose stool, exactly as your pharmacist showed you","24小时后：第一次稀便时就开始服用loperamide，严格按照药剂师的指示","24 மணி நேரத்திற்குப் பின்: முதல் தளர்வான மலத்திலேயே, மருந்தாளர் கூறியபடி loperamide தொடங்குங்கள்"]]},
+pac:{n:"Paclitaxel",s:["ner","inf","all","hai","pai"],t:[["Anda akan diberi ubat pencegah alahan sebelum rawatan","You will be given medicine to prevent an allergic reaction before treatment","治疗前会给您预防过敏的药物","சிகிச்சைக்கு முன் ஒவ்வாமை தடுப்பு மருந்து வழங்கப்படும்"]]},
+doc:{n:"Docetaxel",s:["inf","all","hai","mou","dia","ner","ski","pai"],t:[
+["Ambil tablet dexamethasone seperti diarah, bermula sehari sebelum rawatan. Jika terlupa, beritahu kami sebelum drip dimulakan","Take your dexamethasone tablets as directed, starting the day before treatment. If you forgot, tell us before the drip starts","按指示服用dexamethasone药片，从治疗前一天开始。如忘记服用，请在滴注前告诉我们","சிகிச்சைக்கு முந்தைய நாள் முதல், அறிவுறுத்தியபடி dexamethasone மாத்திரைகளை எடுங்கள். மறந்திருந்தால் டிரிப் தொடங்கும் முன் சொல்லுங்கள்"],
+["Beritahu kami jika kaki bengkak atau berat badan naik cepat","Tell us if your legs swell or your weight goes up quickly","如腿肿或体重快速增加，请告诉我们","கால் வீங்கினால் அல்லது எடை விரைவாகக் கூடினால் சொல்லுங்கள்"]]},
+carbo:{n:"Carboplatin",s:["ble","inf","nau","ana","all"],t:[["Mudah berdarah paling mungkin kira-kira 2 hingga 3 minggu selepas rawatan","Bleeding is most likely about 2 to 3 weeks after treatment","治疗后约2至3周最容易出血","சிகிச்சைக்குப் பின் சுமார் 2 முதல் 3 வாரங்களில் இரத்தப்போக்கு வாய்ப்பு அதிகம்"]]},
+cis:{n:"Cisplatin",s:["nau","kid","ner","inf","ana"],t:[
+["Minum 2 hingga 3 liter air sehari selama beberapa hari selepas rawatan, melainkan doktor hadkan air anda","Drink 2 to 3 litres of water a day for a few days after treatment, unless your doctor limits your fluids","除非医生限制饮水，治疗后数天每天喝2至3公升水","மருத்துவர் நீரைக் கட்டுப்படுத்தாவிட்டால், சிகிச்சைக்குப் பின் சில நாட்கள் தினமும் 2 முதல் 3 லிட்டர் நீர் குடியுங்கள்"],
+["Beritahu kami jika telinga berdesing atau kurang dengar","Tell us if your ears ring or your hearing gets worse","如耳鸣或听力下降，请告诉我们","காதில் இரைச்சல் அல்லது கேட்கும் திறன் குறைந்தால் சொல்லுங்கள்"]]},
+gem:{n:"Gemcitabine",s:["ble","inf","ana","ski","nau"],t:[
+["Rasa seperti selesema boleh berlaku dalam 24 jam. Demam 38°C atau lebih tetap perlu ke hospital","You may feel flu-like within 24 hours. A fever of 38°C or higher still means going to hospital","24小时内可能有类似流感的感觉。发烧38°C或以上仍须去医院","24 மணி நேரத்திற்குள் சளிக்காய்ச்சல் போல உணரலாம். 38°C அல்லது அதற்கு மேல் காய்ச்சல் என்றால் மருத்துவமனை செல்ல வேண்டும்"],
+["Batuk atau sesak nafas yang baru: ke hospital segera","New cough or breathlessness: go to hospital quickly","新出现咳嗽或气促：尽快去医院","புதிய இருமல் அல்லது மூச்சுத் திணறல்: விரைவாக மருத்துவமனை செல்லுங்கள்"]]},
+epi:{n:"Epirubicin",s:["nau","hai","inf","mou","hea"],t:RED},
+dox:{n:"Doxorubicin",s:["nau","hai","inf","mou","hea"],t:RED},
+cyc:{n:"Cyclophosphamide",s:["nau","inf","hai"],t:[
+["Minum 2 hingga 3 liter air sehari, melainkan doktor hadkan air anda, dan kerap kencing","Drink 2 to 3 litres of water a day, unless your doctor limits your fluids, and pass urine often","除非医生限制饮水，每天喝2至3公升水，并勤排尿","மருத்துவர் நீரைக் கட்டுப்படுத்தாவிட்டால் தினமும் 2 முதல் 3 லிட்டர் நீர் குடியுங்கள்; அடிக்கடி சிறுநீர் கழியுங்கள்"],
+["Beritahu kami segera jika kencing berdarah atau pedih","Tell us quickly if you have blood in your urine or it burns","如尿血或排尿灼痛，请尽快告诉我们","சிறுநீரில் இரத்தம் அல்லது எரிச்சல் இருந்தால் உடனே சொல்லுங்கள்"]]},
+pem:{n:"Pemetrexed",s:["inf","ski","mou","ana","kid"],t:[
+["Ambil asid folik setiap hari dan suntikan vitamin B12 seperti dijadualkan. Jangan berhenti sendiri","Take folic acid every day and have your vitamin B12 injections as scheduled. Do not stop on your own","每天服用叶酸，并按时注射维生素B12。不要自行停止","தினமும் ஃபோலிக் அமிலம் எடுங்கள்; திட்டமிட்டபடி வைட்டமின் B12 ஊசி போடுங்கள். நீங்களாக நிறுத்தாதீர்கள்"],
+["Ambil tablet dexamethasone seperti diarah untuk mengurangkan ruam","Take dexamethasone tablets as directed to reduce rash","按指示服用dexamethasone药片以减少皮疹","தடிப்பைக் குறைக்க அறிவுறுத்தியபடி dexamethasone மாத்திரை எடுங்கள்"]]},
+tras:{n:"Trastuzumab",nc:1,s:["hea","all"],t:[
+["Menggigil dan demam ringan boleh berlaku semasa drip pertama. Beritahu jururawat","Chills and mild fever can happen during the first drip. Tell the nurse","第一次滴注时可能发冷和轻微发烧。请告诉护士","முதல் டிரிப்பின்போது நடுக்கமும் இலேசான காய்ச்சலும் வரலாம். செவிலியரிடம் சொல்லுங்கள்"],
+["Jangan terlepas temujanji; jika lewat, dos mungkin perlu dimulakan semula","Do not miss appointments; if you are late, the dose may need restarting","不要错过预约；如延误，可能需要重新开始剂量","சந்திப்புகளைத் தவறவிடாதீர்கள்; தாமதமானால் மருந்தளவை மீண்டும் தொடங்க நேரலாம்"],HEART]},
+per:{n:"Pertuzumab",nc:1,s:["dia","hea","all","ski"],t:[["Diberi bersama trastuzumab. Cirit-birit adalah biasa; beritahu kami jika berlarutan","Given together with trastuzumab. Diarrhoea is common; tell us if it goes on","与trastuzumab一起使用。腹泻很常见；如持续，请告诉我们","trastuzumab உடன் வழங்கப்படும். வயிற்றுப்போக்கு பொதுவானது; தொடர்ந்தால் சொல்லுங்கள்"]]},
+palbo:{n:"Palbociclib",o:1,s:["inf","ana","mou","nau","dia","hai"],t:[["Telan kapsul bersama makanan, pada waktu yang sama setiap hari","Swallow the capsule with food, at the same time each day","每天同一时间随餐吞服胶囊","ஒவ்வொரு நாளும் ஒரே நேரத்தில் உணவுடன் கேப்ஸ்யூலை விழுங்குங்கள்"],D3W,GRAPE]},
+ribo:{n:"Ribociclib",o:1,s:["inf","hea","liv","nau","dia","hai"],t:[["Boleh diambil dengan atau tanpa makanan, sebaiknya waktu pagi","Can be taken with or without food, best in the morning","可随餐或空腹服用，最好在早上","உணவுடன் அல்லது இல்லாமல் எடுக்கலாம்; காலையில் எடுப்பது நல்லது"],D3W,GRAPE,["Ubat ini boleh mengubah rentak jantung. Hadir ujian ECG dan tanya kami sebelum ambil ubat baharu","This medicine can change your heart rhythm. Have your ECG tests and ask us before taking any new medicine","此药可能影响心律。请按时做心电图，服用任何新药前先询问我们","இந்த மருந்து இதயத் துடிப்பை மாற்றலாம். ECG பரிசோதனைகளுக்கு வாருங்கள்; புதிய மருந்து எடுக்கும் முன் கேளுங்கள்"]]},
+abi:{n:"Abiraterone",o:1,nc:1,s:["bp","liv","ana"],t:[
+["Makanan sangat mempengaruhi ubat ini. Ambil tepat seperti arahan pegawai farmasi HKB, sama ada semasa perut kosong atau dengan sarapan rendah lemak. Jangan ubah sendiri","Food strongly affects this medicine. Take it exactly as your HKB pharmacist told you, either on an empty stomach or with a low-fat breakfast. Do not change this yourself","食物对此药影响很大。请严格按照HKB药剂师的指示，空腹或随低脂早餐服用。不要自行更改","உணவு இந்த மருந்தை மிகவும் பாதிக்கும். வெறும் வயிற்றிலா, குறைந்த கொழுப்புக் காலை உணவுடனா என்பதை HKB மருந்தாளர் கூறியபடியே எடுங்கள். நீங்களாக மாற்றாதீர்கள்"],
+["Ambil bersama steroid (prednisolone) setiap hari. Jangan berhenti steroid secara tiba-tiba","Take it with your steroid (prednisolone) every day. Never stop the steroid suddenly","每天与类固醇（prednisolone）一起服用。切勿突然停用类固醇","தினமும் ஸ்டீராய்டுடன் (prednisolone) எடுங்கள். ஸ்டீராய்டைத் திடீரென நிறுத்தாதீர்கள்"]]}
+};
+/* g kumpulan, c hari satu kitaran (0 = ikut doktor, "d" = setiap hari) */
+const RG=[
+["fec","FEC",["fu","epi","cyc"],1,21],["fec-d","FEC → Docetaxel",["fu","epi","cyc","doc"],1,21],["fec-dh","FEC → Docetaxel + Trastuzumab",["fu","epi","cyc","doc","tras"],1,21],
+["ec","EC",["epi","cyc"],1,21],["ec-d","EC → Docetaxel",["epi","cyc","doc"],1,21],["ec-dh","EC → Docetaxel + Trastuzumab",["epi","cyc","doc","tras"],1,21],["ec-dhp","EC → Docetaxel + Trastuzumab + Pertuzumab",["epi","cyc","doc","tras","per"],1,21],
+["ac","AC",["dox","cyc"],1,21],["tch","TC + Trastuzumab",["doc","cyc","tras"],1,21],["dh","Docetaxel + Trastuzumab",["doc","tras"],1,21],["pac-h","Paclitaxel + Trastuzumab",["pac","tras"],1,0],["tras","Trastuzumab",["tras"],1,21],
+["xelox","XELOX (CAPOX)",["oxa","cape"],2,21],["iri","Irinotecan",["iri"],2,0],["xeliri","XELIRI",["iri","cape"],2,0],
+["gem","Gemcitabine",["gem"],2,0],["gem-carbo","Gemcitabine + Carboplatin",["gem","carbo"],2,21],["gemox","GEMOX",["gem","oxa"],2,0],["gem-cape","Gemcitabine + Capecitabine",["gem","cape"],2,0],
+["pac-carbo","Paclitaxel + Carboplatin",["pac","carbo"],2,21],["pem","Pemetrexed",["pem"],2,21],["pem-carbo","Pemetrexed + Carboplatin",["pem","carbo"],2,21],["cis","Cisplatin (+ radioterapi)",["cis"],2,7],
+["cape","Capecitabine",["cape"],3,21],["palbo","Palbociclib",["palbo"],3,28],["ribo","Ribociclib",["ribo"],3,28],["abi","Abiraterone",["abi"],3,"d"]
+].map(([id,n,k,g,c])=>({id,n,k,g,c}));
+const ORAL=[
+["Ambil pada waktu yang sama setiap hari. Telan terus; jangan potong, hancurkan atau kunyah","Take it at the same time every day. Swallow it whole; do not cut, crush or chew","每天在同一时间服用。整颗吞服，不要切开、压碎或咀嚼","தினமும் ஒரே நேரத்தில் எடுங்கள். முழுதாக விழுங்குங்கள்; வெட்டவோ, நசுக்கவோ, மெல்லவோ வேண்டாம்"],
+["Terlupa? Tinggalkan dos itu dan ambil dos seterusnya pada waktu biasa. Jangan sekali-kali gandakan dos","Missed a dose? Skip it and take the next one at the usual time. Never double the dose","忘记服药？跳过该次，按平时时间服下一次。切勿服双倍剂量","மறந்துவிட்டீர்களா? அதை விட்டுவிட்டு அடுத்ததை வழக்கமான நேரத்தில் எடுங்கள். ஒருபோதும் இரட்டிப்பாக எடுக்காதீர்கள்"],
+["Termuntah selepas ambil ubat? Jangan ulang dos. Ambil dos seterusnya seperti biasa","Vomited after a dose? Do not repeat it. Take the next one as usual","服药后呕吐？不要补服。按平时时间服下一次","மருந்துக்குப் பின் வாந்தி எடுத்தீர்களா? மீண்டும் எடுக்காதீர்கள். அடுத்ததை வழக்கம்போல் எடுங்கள்"],
+["Wanita hamil dan kanak-kanak tidak boleh memegang ubat ini. Basuh tangan selepas memegangnya","Pregnant women and children must not handle this medicine. Wash your hands after touching it","孕妇和儿童不可接触此药。接触后请洗手","கர்ப்பிணிகளும் குழந்தைகளும் இந்த மருந்தைத் தொடக்கூடாது. தொட்ட பின் கை கழுவுங்கள்"],
+["Simpan dalam bungkusan asal, dalam bekas tertutup, berasingan daripada ubat lain dan jauh daripada kanak-kanak","Keep it in its original pack inside a closed container, away from other medicines and children","保留原包装，放在密封容器中，与其他药物分开，并远离儿童","அசல் பொதியில், மூடிய கொள்கலனில், பிற மருந்துகளிலிருந்தும் குழந்தைகளிடமிருந்தும் விலக்கி வைக்கவும்"],
+["Jangan buang ubat lebihan. Pulangkan ke farmasi pada lawatan seterusnya","Do not throw away leftover medicine. Return it to the pharmacy at your next visit","不要丢弃剩余药物。下次复诊时交回药房","மீதமான மருந்தைக் குப்பையில் போடாதீர்கள். அடுத்த வருகையில் மருந்தகத்தில் திருப்பிக் கொடுங்கள்"]];
+/* x:1 = hanya untuk rawatan sitotoksik */
+const CARE=[
+{x:1,t:["Elak tempat sesak dan orang sakit, terutama 1 hingga 2 minggu selepas rawatan. Pakai pelitup muka di tempat awam","Avoid crowds and sick people, especially for 1 to 2 weeks after treatment. Wear a mask in public","避开人群和病人，尤其是治疗后1至2周。在公共场所戴口罩","கூட்டத்தையும் நோயாளிகளையும் தவிருங்கள், குறிப்பாக சிகிச்சைக்குப் பின் 1 முதல் 2 வாரங்கள். பொது இடங்களில் முகக்கவசம் அணியுங்கள்"]},
+{x:1,t:["Elak makanan mentah atau separuh masak seperti salad mentah, sushi dan telur separuh masak","Avoid raw or half-cooked food such as raw salad, sushi and half-boiled eggs","避免生食或半熟食物，如生沙拉、寿司和半熟蛋","பச்சை அல்லது பாதி வெந்த உணவைத் தவிருங்கள்: பச்சை சாலட், சுஷி, பாதி வெந்த முட்டை"]},
+{t:["Jangan merokok atau minum alkohol","Do not smoke or drink alcohol","不要吸烟或喝酒","புகைபிடிக்கவோ மது அருந்தவோ வேண்டாம்"]},
+{t:["Kekal aktif tetapi jangan terlalu penat. Makan makanan berkhasiat dan minum air secukupnya","Stay active but do not overdo it. Eat well and drink enough water","保持活动，但不要过度劳累。饮食营养均衡，喝足够的水","செயல்பாட்டுடன் இருங்கள்; அளவுக்கு மீறாதீர்கள். சத்தான உணவும் போதிய நீரும் எடுங்கள்"]},
+{x:1,t:["Tutup penutup dan pam tandas 2 kali selepas guna, sekurang-kurangnya 2 hari selepas drip dan sepanjang ambil ubat makan","Close the lid and flush the toilet twice after use, for at least 2 days after a drip and all the time you are on tablets","如厕后盖上马桶盖并冲水两次，滴注后至少2天内，以及服用口服药的整个期间","டிரிப்புக்குப் பின் குறைந்தது 2 நாட்களும், வாய்வழி மருந்து எடுக்கும் காலம் முழுவதும், கழிப்பறை மூடியை மூடி இரண்டு முறை நீர் ஊற்றுங்கள்"]},
+{x:1,t:["Basuh berasingan pakaian yang terkena air kencing, najis, muntah atau darah. Penjaga perlu pakai sarung tangan","Wash clothes with urine, stool, vomit or blood on them separately. Caregivers should wear gloves","沾有尿液、粪便、呕吐物或血液的衣物要分开洗。照顾者应戴手套","சிறுநீர், மலம், வாந்தி அல்லது இரத்தம் பட்ட துணிகளைத் தனியாகத் துவையுங்கள். பராமரிப்பவர் கையுறை அணிய வேண்டும்"]},
+{x:1,t:["Sisa yang terkena cecair badan: balut dan ikat dalam 2 lapis beg plastik sebelum dibuang","Waste with body fluids on it: wrap and tie it in 2 plastic bags before throwing it away","沾有体液的废物：用两层塑料袋包好绑紧后再丢弃","உடல் திரவம் பட்ட கழிவுகளை 2 பிளாஸ்டிக் பைகளில் கட்டி அப்புறப்படுத்துங்கள்"]},
+{t:["Minta sokongan keluarga dan rakan. Beritahu kami jika anda risau atau sedih berpanjangan","Lean on family and friends. Tell us if you feel worried or low for a long time","寻求家人和朋友的支持。如长时间担忧或情绪低落，请告诉我们","குடும்பம், நண்பர்களின் ஆதரவைப் பெறுங்கள். நீண்ட நாள் கவலை அல்லது மனச்சோர்வு இருந்தால் சொல்லுங்கள்"]}];
+const DUR=[
+["Jangan hamil atau menghamilkan pasangan semasa rawatan. Guna pencegah kehamilan yang berkesan, dan tanya berapa lama perlu diteruskan selepas rawatan","Do not get pregnant or make your partner pregnant during treatment. Use effective contraception, and ask how long to continue after treatment","治疗期间不要怀孕或使伴侣怀孕。请采取有效避孕措施，并询问治疗后需持续多久","சிகிச்சையின்போது கர்ப்பமடையவோ துணையைக் கர்ப்பமாக்கவோ வேண்டாம். பயனுள்ள கருத்தடையைப் பயன்படுத்துங்கள்; சிகிச்சைக்குப் பின் எவ்வளவு காலம் தொடர வேண்டும் எனக் கேளுங்கள்"],
+["Jangan menyusukan bayi semasa rawatan","Do not breastfeed during treatment","治疗期间不要哺乳","சிகிச்சையின்போது தாய்ப்பால் கொடுக்காதீர்கள்"],
+["Rawatan boleh menjejaskan kesuburan. Bincang dengan doktor sebelum mula jika anda merancang anak","Treatment can affect fertility. Talk to your doctor before starting if you plan to have children","治疗可能影响生育能力。如计划生育，请在开始前与医生商量","சிகிச்சை கருவுறுதலைப் பாதிக்கலாம். குழந்தை திட்டமிருந்தால் தொடங்கும் முன் மருத்துவரிடம் பேசுங்கள்"],
+["Tanya dahulu sebelum ambil ubat lain, vitamin, suplemen, ubat tradisional atau vaksin","Ask us before taking any other medicine, vitamin, supplement, traditional remedy or vaccine","服用任何其他药物、维生素、保健品、传统药物或接种疫苗前，请先询问","வேறு மருந்து, வைட்டமின், துணை உணவு, பாரம்பரிய மருந்து அல்லது தடுப்பூசிக்கு முன் கேளுங்கள்"],
+["Beritahu setiap doktor dan doktor gigi bahawa anda sedang menjalani rawatan kanser","Tell every doctor and dentist that you are having cancer treatment","告诉每位医生和牙医您正在接受癌症治疗","நீங்கள் புற்றுநோய் சிகிச்சை பெறுவதை ஒவ்வொரு மருத்துவரிடமும் பல் மருத்துவரிடமும் சொல்லுங்கள்"],
+["Buat pemeriksaan gigi jika dinasihatkan. Gigi yang sihat mengurangkan masalah mulut semasa rawatan","Have a dental check if advised. Healthy teeth mean fewer mouth problems during treatment","如医生建议，请做牙科检查。牙齿健康可减少治疗期间的口腔问题","அறிவுறுத்தினால் பல் பரிசோதனை செய்யுங்கள். ஆரோக்கியமான பற்கள் சிகிச்சையின்போது வாய்ப் பிரச்சினைகளைக் குறைக்கும்"],
+["Bincang dengan majikan atau sekolah untuk masa rawatan dan rehat","Talk to your employer or school about time for treatment and rest","与雇主或学校商量治疗和休息时间","சிகிச்சைக்கும் ஓய்வுக்கும் நேரம் குறித்து வேலை இடம் அல்லது பள்ளியில் பேசுங்கள்"]];
+/* Senarai semak ikut borang Patient's Chemotherapy Counselling HKB */
+const CK=[
+["POINT 1: Pengenalan","",["Perkenalkan diri","Terangkan tujuan kaunseling"]],
+["POINT 2: Regimen pesakit","ubat",["Apa itu kemoterapi dan cara ia diberi (kitaran, hari rehat)","Regimen pesakit","Ubat yang akan diterima, termasuk pre-med (cth. dexamethasone)","Jadual: bilangan kitaran, tempoh, hari rawatan"]],
+["Tambahan: ubat oral","oral",["Cara dan waktu ambil","Interaksi makanan dan ubat","Jangan potong, hancur atau kunyah","Terlupa dos","Jika muntah","Pengendalian selamat (wanita hamil, kanak-kanak)","Penyimpanan","Pulangkan ubat lebihan"]],
+["POINT 3: Semasa kemoterapi","semasa",["Kehamilan dan pencegahan","Penyusuan","Kesuburan","Pemeriksaan gigi","Ubat lain, vaksin, vitamin, suplemen","Majikan atau sekolah","Ujian darah, ECHO dan ujian lain"]],
+["POINT 4: Kesan sampingan","kesan",["Kesan sampingan umum dan cara mengatasinya","Kesan sampingan khusus regimen"]],
+["POINT 5: Langkah berjaga-jaga","jaga",["Elak tempat sesak, pakai pelitup muka","Demam atau pendarahan: ke hospital segera","Maklumkan doktor atau doktor gigi lain","Elak makanan mentah","Elak alkohol dan rokok","Aktif, makan sihat, minum air","Pam tandas 2 kali","Basuh pakaian berasingan","Buang sisa cecair badan dengan betul","Sokongan keluarga"]]];
+const SITE="https://arkedfarmasihkb.github.io/kemo/",QR=`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 33 33" class="segno"><path class="qrline" stroke="#000" d="M2 2.5h7m2 0h1m4 0h1m2 0h2m3 0h7m-29 1h1m5 0h1m1 0h2m2 0h1m1 0h1m1 0h3m1 0h1m1 0h1m5 0h1m-29 1h1m1 0h3m1 0h1m1 0h3m3 0h3m1 0h2m2 0h1m1 0h3m1 0h1m-29 1h1m1 0h3m1 0h1m1 0h2m1 0h1m1 0h1m2 0h5m1 0h1m1 0h3m1 0h1m-29 1h1m1 0h3m1 0h1m2 0h1m1 0h1m1 0h1m2 0h5m1 0h1m1 0h3m1 0h1m-29 1h1m5 0h1m4 0h1m1 0h2m1 0h2m4 0h1m5 0h1m-29 1h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7m-21 1h1m1 0h3m1 0h2m2 0h1m-19 1h1m5 0h1m1 0h1m3 0h2m3 0h1m1 0h1m1 0h2m2 0h3m-28 1h5m5 0h1m2 0h3m2 0h2m3 0h2m1 0h2m-25 1h1m1 0h2m3 0h1m2 0h5m2 0h1m2 0h2m-25 1h4m5 0h3m2 0h3m6 0h3m-26 1h1m1 0h5m2 0h2m2 0h2m1 0h1m3 0h1m1 0h2m4 0h1m-29 1h5m5 0h1m1 0h1m2 0h1m1 0h4m1 0h3m2 0h2m-29 1h1m4 0h4m2 0h2m2 0h2m1 0h1m1 0h1m2 0h1m1 0h2m-26 1h4m2 0h1m3 0h1m2 0h2m3 0h2m5 0h1m1 0h1m-28 1h1m1 0h1m1 0h3m2 0h1m1 0h1m4 0h1m2 0h1m4 0h2m-27 1h4m1 0h1m3 0h1m1 0h1m1 0h1m1 0h2m2 0h2m1 0h3m1 0h3m-29 1h2m1 0h2m1 0h1m1 0h1m2 0h1m3 0h1m1 0h1m1 0h1m1 0h3m1 0h1m2 0h1m-29 1h1m3 0h1m6 0h1m1 0h1m4 0h1m2 0h1m2 0h1m-25 1h1m2 0h1m1 0h3m1 0h1m1 0h1m2 0h1m2 0h1m2 0h5m1 0h3m-21 1h1m1 0h1m3 0h2m1 0h2m1 0h1m3 0h2m-26 1h7m4 0h1m3 0h1m2 0h3m1 0h1m1 0h3m-27 1h1m5 0h1m2 0h1m2 0h1m1 0h3m1 0h3m3 0h1m2 0h2m-29 1h1m1 0h3m1 0h1m3 0h1m2 0h2m1 0h1m2 0h7m2 0h1m-29 1h1m1 0h3m1 0h1m3 0h3m1 0h2m3 0h1m1 0h1m1 0h1m1 0h2m1 0h1m-29 1h1m1 0h3m1 0h1m2 0h4m1 0h2m3 0h2m1 0h6m-28 1h1m5 0h1m3 0h1m1 0h1m2 0h2m5 0h5m1 0h1m-29 1h7m1 0h2m3 0h1m1 0h1m1 0h1m1 0h1m1 0h2m1 0h1m1 0h1"/></svg>`;
+const $=s=>document.querySelector(s),app=$("#app");
+const mem={get(k){try{return localStorage.getItem(k)}catch(e){return null}},set(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
+let L=Math.max(0,LANGS.findIndex(l=>l[0]===mem.get("kemoLang")));
+let want=null,last="";let ticks={};try{ticks=JSON.parse(sessionStorage.getItem("kemoTicks"))||{}}catch(e){}
+const t=a=>a[L],u=k=>U[k][L],li=a=>a.map(x=>`<li>${t(x)}</li>`).join("");
+const SPK='<svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M3 9v6h4l6 5V4L7 9z"/><path d="M16 8a5 5 0 0 1 0 8M18.5 5a9 9 0 0 1 0 14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>';
+const say=id=>`<button class="say" data-say="${id}">${SPK}<span>${u("read")}</span></button>`;
+const hd=(h,id)=>`<div class="hd"><h2>${h}</h2>${say(id)}</div>`;
+const DRIP='<svg viewBox="0 0 150 190" aria-hidden="true"><path d="M112 190V22q0-10-10-10H58" fill="none" stroke="#4a2a86" stroke-width="6" stroke-linecap="round"/><path d="M58 12v14" stroke="#4a2a86" stroke-width="5"/><path d="M30 26h56q8 0 8 8v66q0 14-14 18l-12 4H48l-12-4q-14-4-14-18V34q0-8 8-8z" fill="#fff"/><path d="M22 62h72v38q0 14-14 18l-12 4H48l-12-4q-14-4-14-18z" fill="#f3a6bd"/><path d="M80 26h6q8 0 8 8v66q0 14-14 18l-8 3q8-6 8-20z" fill="#4a2a86" opacity=".16"/><path d="M34 40h26M34 50h16" stroke="#4a2a86" stroke-width="4" stroke-linecap="round"/><rect x="50" y="122" width="16" height="22" rx="5" fill="#fff" stroke="#4a2a86" stroke-width="3"/><path d="M58 127q5 6 0 10-5-4 0-10z" fill="#d9577f"/><path d="M58 144v18q0 16-18 16T10 190" fill="none" stroke="#d9577f" stroke-width="5"/></svg>';
+function treat(){
+  const h=location.hash.slice(1);
+  const r=RG.find(r=>r.id===h);if(r)return r;
+  if(h.startsWith("c-")){const k=h.slice(2).split("-").filter(x=>Object.hasOwn(DR,x));if(k.length)return{id:h,n:k.map(x=>DR[x].n).join(" + "),k,c:0}}
+  return null}
+function seOf(r){const s=[];const mx=Math.max(...r.k.map(k=>DR[k].s.length));for(let i=0;i<mx;i++)r.k.forEach(k=>{const x=DR[k].s[i];if(x&&!s.includes(x))s.push(x)});
+  if(s.includes("inf")){s.splice(s.indexOf("inf"),1);s.unshift("inf")}return s}
+const fev=()=>`<div class="fev"><div class="w">${u("fever")}</div></div>`;
+const draft=()=>u("draft")?`<div class="draft"><div class="w">${u("draft")}</div></div>`:"";
+const foot=()=>`<footer><div class="w"><p>${u("note")}</p><p>${u("priv")}</p><p>Rujukan: Buku Chemo Diary 2026 dan borang Patient's Chemotherapy Counselling, Unit Farmasi Onkologi, Hospital Kepala Batas; Protokol Terapi Sistemik KKM 2016.</p><p><b>Created by Zarif Zainol, RPh 25633</b></p><p><a href="#farmasi" style="color:inherit">Untuk pegawai farmasi: senarai semak kaunseling</a></p></div></footer>`;
+function home(){
+  const g=n=>`<h3>${u("g"+n)}</h3><div class="rg">${RG.filter(r=>r.g===n).map(r=>`<a href="#${r.id}"><b>${r.n}</b>${/^[A-Z() ]+$/.test(r.n)||r.n.startsWith("FEC →")||r.n.startsWith("EC →")||r.n.startsWith("TC")?`<span>${r.k.map(k=>DR[k].n).join(", ")}</span>`:""}</a>`).join("")}</div>`;
+  return `<div class="top"><div class="w hero"><div><h1>${u("title")}</h1><p>${u("sub")}</p></div>${DRIP}</div></div>${draft()}${fev()}
+  <main class="sec"><div class="w"><h2>${u("pick")}</h2><p class="mut" style="margin:6px 0 20px">${u("pickh")}</p>${g(1)}${g(2)}${g(3)}
+  <details><summary>${u("own")}</summary><div class="in">${Object.keys(DR).map(k=>`<label class="pk"><input type="checkbox" id="pk-${k}" value="${k}">${DR[k].n}</label>`).join("")}<button class="go" id="own" disabled>${u("show")}</button></div></details></div></main>${foot()}`}
+function guide(r){
+  const cyto=r.k.some(k=>!DR[k].nc),or=r.k.filter(k=>DR[k].o);
+  const cy=r.c==="d"?u("cycD"):r.c?u("cyc").replace("{n}",r.c):u("cyc0");
+  return `<div class="top"><div class="w" style="padding-block:6px 22px"><button class="lk" id="back">← ${u("back")}</button><h1 style="font-size:clamp(28px,7vw,40px)">${r.n}</h1></div></div>${draft()}${fev()}
+  <nav><div>${[["ubat","nMed"],["kesan","nSE"],["jaga","nCare"],["bantuan","nHelp"]].map(([a,b])=>`<button data-to="${a}">${u(b)}</button>`).join("")}</div></nav>
+  <main>
+  <section class="sec" id="ubat"><div class="w">${hd(u("nMed"),"ubat")}
+   <div style="display:grid;gap:10px;margin-bottom:20px">${cyto?`<h3>${u("what")}</h3>`:""}<p>${cyto?u("whatT"):u("whatN")}</p><p>${cy}</p><p>${u("blood")}</p></div>
+   ${r.k.map(k=>`<div class="dr"><h3>${DR[k].n} <small>${DR[k].o?u("oral"):u("drip")}</small></h3><ul>${li(DR[k].t)}</ul></div>`).join("")}</div></section>
+  ${or.length?`<section class="sec pale" id="oral"><div class="w">${hd(u("oralH"),"oral")}<ul>${li(ORAL)}</ul></div></section>`:""}
+  <section class="sec" id="kesan"><div class="w"><div class="hd"><h2>${u("seH")}</h2></div><p class="mut" style="margin-bottom:16px">${u("seP")}</p>
+   ${seOf(r).map((k,i)=>{const s=SE[k];return `<details ${i?"":"open"} id="se-${k}"><summary>${t(s.n)}</summary><div class="in"><p class="mut">${t(s.w)}</p><div><h3 style="margin-bottom:6px">${u("doH")}</h3><ul>${li(s.d)}</ul></div>${s.r.length?`<div class="urg"><h3>${u("goH")}</h3><ul>${li(s.r)}</ul></div>`:""}<div>${say("se-"+k)}</div></div></details>`}).join("")}</div></section>
+  <section class="sec pale" id="jaga"><div class="w">${hd(u("careH"),"jaga")}<ul class="st">${li(CARE.filter(c=>cyto||!c.x).map(c=>c.t))}</ul></div></section>
+  <section class="sec" id="semasa"><div class="w">${hd(u("durH"),"semasa")}<ul class="st">${li(DUR)}</ul></div></section>
+  <section class="sec er" id="bantuan"><div class="w">${hd(u("now"),"bantuan")}<ul>${li(NOW)}</ul><p>${t(FEVX)}</p><p style="margin-top:12px;font-weight:700">${u("c999")}</p></div></section>
+  <section class="sec"><div class="w"><h3>${u("card")}</h3><div class="card" lang="en"><p><b>This patient is on cancer treatment: ${r.n}</b></p>${cyto?`<p>If temperature is 38°C or higher, or the patient is unwell: please assess urgently for febrile neutropenia.</p><p lang="ms">Pesakit ini sedang menjalani rawatan kanser. Jika suhu 38°C atau lebih, atau pesakit tidak sihat, sila nilai segera untuk demam neutropenia.</p>`:`<p lang="ms">Pesakit ini sedang menjalani rawatan kanser. Sila nilai segera.</p>`}</div>
+   <h3 style="margin-top:28px">${u("call")}</h3><a class="tel" href="tel:045793333">04-579 3333</a><p>${u("callN")}</p></div></section>
+  </main>${foot()}`}
+function farmasi(){
+  const lr=RG.find(r=>r.id===last),live=location.hostname.endsWith("github.io");
+  return `<div class="top"><div class="w" style="padding-block:6px 22px"><button class="lk" id="back">← Panduan pesakit</button><h1 style="font-size:clamp(28px,7vw,40px)">Senarai semak kaunseling</h1><p style="margin-top:8px">Ikut borang Patient's Chemotherapy Counselling HKB. Tanda hilang bila tab ditutup.</p></div></div>
+  <main class="sec"><div class="w">
+  <h2>1. Pesakit scan QR ini</h2><div style="margin:12px 0 26px">${live?`<div class="qr">${QR}</div>`:`<p class="mut">QR akan muncul di sini selepas website dilancarkan.</p>`}</div>
+  <h2>2. Pilih regimen pesakit</h2><select id="fr" class="go" style="width:100%;margin:12px 0;background:var(--bg);color:var(--ink);border:2px solid var(--deep)"><option value="">Pilih regimen</option>${RG.map(r=>`<option value="${r.id}" ${r===lr?"selected":""}>${r.n}</option>`).join("")}</select><div id="frx"></div>
+  <h2 style="margin:26px 0 12px">3. Tanda poin yang sudah diterangkan</h2>
+  ${CK.map(([h,to,a],i)=>`<div class="ph" ${i===2?'id="ckoral"':""}><h3>${h}</h3>${a.map((x,j)=>`<label class="ck"><input type="checkbox" id="ck-${i}-${j}" ${ticks[i+"-"+j]?"checked":""}><span>${x}</span></label>`).join("")}${to?`<button class="lk" data-open="${to}">Buka bahagian ini untuk pesakit</button>`:""}</div>`).join("")}
+  <p id="cnt" style="margin:18px 0;font-weight:700"></p><button class="go" id="rst">Mula pesakit baharu</button></div></main>${foot()}`}
+function frx(){const r=RG.find(r=>r.id===$("#fr").value);
+  $("#frx").innerHTML=r?`<p class="mut">Kesan sampingan khusus untuk POINT 4 (SE1 hingga SE5):</p><ol style="margin:6px 0">${seOf(r).slice(0,5).map(k=>`<li>${SE[k].n[0]} / ${SE[k].n[1]}</li>`).join("")}</ol>`:"";
+  $("#ckoral").hidden=!!r&&!r.k.some(k=>DR[k].o);cnt()}
+function cnt(){const c=[...document.querySelectorAll(".ph:not([hidden]) .ck input")];$("#cnt").textContent=`${c.filter(x=>x.checked).length} daripada ${c.length} poin sudah ditanda`}
+/* Baca kuat */
+const syn=window.speechSynthesis,CODE=["ms","en","zh","ta"];let on=null,job=0;
+if(syn)syn.getVoices();
+let tt;const toast=m=>{const e=$("#toast");e.textContent=m;e.hidden=false;clearTimeout(tt);tt=setTimeout(()=>e.hidden=true,3500)};
+function hush(){job++;if(syn)syn.cancel();if(on){on.classList.remove("on");on.lastElementChild.textContent=u("read");on=null}}
+function speak(b){
+  if(on===b)return hush();hush();
+  if(!syn||!window.SpeechSynthesisUtterance)return toast(u("novoice"));
+  const vs=syn.getVoices(),f=p=>vs.find(v=>v.lang.toLowerCase().replace("_","-").startsWith(p));
+  const v=L===0?(f("ms")||f("id")):L===2?(f("zh-cn")||f("cmn")||f("zh")):L===1?(f("en-gb")||f("en")):f("ta");
+  if(vs.length&&!v)return toast(u("novoice"));
+  const box=document.getElementById(b.dataset.say),q=[...box.querySelectorAll("h2,h3,p,li,summary")].filter(e=>e.textContent.trim()&&!e.closest("[hidden]")).map(e=>e.textContent.trim());
+  const me=++job;on=b;b.classList.add("on");b.lastElementChild.textContent=u("stop");
+  const next=i=>{if(me!==job)return;if(i>=q.length)return hush();
+    const x=new SpeechSynthesisUtterance(q[i]);if(v)x.voice=v;x.lang=v?v.lang:["ms-MY","en-GB","zh-CN","ta-IN"][L];x.rate=.9;
+    x.onend=()=>next(i+1);x.onerror=()=>{if(me===job){hush();toast(u("novoice"))}};syn.speak(x)};
+  next(0)}
+function draw(top){
+  hush();const h=location.hash.slice(1),r=treat();
+  document.documentElement.lang=h==="farmasi"?"ms":LANGS[L][0];
+  $("#langs").innerHTML=LANGS.map((l,i)=>`<button data-l="${i}" lang="${l[0]}" aria-pressed="${i===L}">${l[1]}</button>`).join("");
+  app.innerHTML=h==="farmasi"?farmasi():r?guide(r):home();
+  document.title=r?`${r.n} · ${u("title")}`:u("title");
+  if(r)last=r.id;if(h==="farmasi")frx();if(top)scrollTo(0,0)}
+const jump=id=>{const e=document.getElementById(id);if(e)e.scrollIntoView({block:"start"})};
+document.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;const d=b.dataset;
+  if(d.l){L=+d.l;mem.set("kemoLang",LANGS[L][0]);const y=scrollY,o=[...document.querySelectorAll("details[open][id]")].map(x=>x.id);draw();o.forEach(i=>{const x=document.getElementById(i);if(x)x.open=true});scrollTo(0,y)}
+  else if(d.say)speak(b);else if(d.to)jump(d.to);
+  else if(d.open){const v=$("#fr").value;if(!v)return toast("Pilih regimen dahulu.");location.hash=v;want=d.open}
+  else if(b.id==="back")location.hash="";
+  else if(b.id==="own")location.hash="c-"+[...document.querySelectorAll(".pk input:checked")].map(x=>x.value).join("-");
+  else if(b.id==="rst"){ticks={};try{sessionStorage.removeItem("kemoTicks")}catch(e){}draw(true)}});
+document.addEventListener("change",e=>{const x=e.target;
+  if(x.closest(".pk"))$("#own").disabled=!document.querySelector(".pk input:checked");
+  if(x.id==="fr"){last=x.value;frx()}
+  if(x.closest(".ck")){ticks[x.id.slice(3)]=x.checked;try{sessionStorage.setItem("kemoTicks",JSON.stringify(ticks))}catch(e){}cnt()}});
+addEventListener("hashchange",()=>{draw(true);if(want){jump(want);want=null}});
+addEventListener("pagehide",hush);
+draw();
+}
+</script>
+</body>
+</html>
